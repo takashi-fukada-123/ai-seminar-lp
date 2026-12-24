@@ -425,6 +425,28 @@ footer{text-align:center;font-size:12px;color:var(--soft);padding:26px 20px 12px
 @keyframes replyBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media (prefers-reduced-motion: reduce){.reply-alert,.reply-alert .kw{animation:none}}
 </style>
+<style>
+/* 仕上げ：強調色とスマホ表示の調整（2027年1月版） */
+strong{color:#C1271B}
+.grey .end b{color:#C1271B}
+.btn{padding-left:40px;padding-right:40px;text-wrap:balance}
+.btn small{text-wrap:balance}
+.btn{word-break:keep-all;overflow-wrap:anywhere}
+.h,.reason h3,.gain h3,.bcard h4,.cmp h3,.course h3,.course .for,.tl b,.x b,.safe li b,.faq summary,.nv-q,.letter h2,.stair h3,.addt h3,.greet b,.story .k{text-wrap:balance}
+p,li,blockquote,dd,.x span,.tl span,.safe li span{text-wrap:pretty}
+.hero h1{font-size:clamp(25px,calc((100vw - 44px) / 10.2),44px)}
+.creds b{font-size:clamp(10.5px,3.2vw,17px);letter-spacing:-.01em}
+.reply-alert b{font-size:clamp(18px,5.4vw,23px)}
+.yu-s li:first-child{flex:1.45}
+.letter{background-image:none;border-top:3px solid var(--gold2)}
+@media(max-width:479px){
+  .whisper{white-space:normal;text-wrap:balance;font-size:13.5px;line-height:1.75;padding:20px 24px 0}
+  .whisper::before,.whisper::after{display:none}
+  .follow{flex-direction:column;align-items:stretch}
+  .course .follow img{flex:none;width:100%}
+}
+@media(max-width:359px){.creds li{padding:9px 3px 10px}.yu h2{font-size:24px}.reply-alert b{font-size:16.5px}.h{font-size:21.5px}.sch-g h3{font-size:14.5px;flex-wrap:wrap}}
+</style>
 </head>
 <body>
 <div class="page">
